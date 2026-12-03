@@ -1,6 +1,7 @@
 # 实验事实与素材交接说明（Stage 0 → Stage 3）
 
 > 本文档仅列出我们实际完成的实验事实、核心数据、代码改动与配套图表/视频索引，供负责结题报告与 PPT 的组员直接取用。
+> 学习率与超参数前后对照表见：[docs/hyperparams-summary.md](hyperparams-summary.md)。
 
 ---
 
