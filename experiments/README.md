@@ -12,6 +12,7 @@
 | `stage2_<实验名>/` | 第二阶段冲高分改进实验与消融对比结果 |
 | `stage3_soccer_continuation/` | 踢球续训 1500→2000 轮（零提升负结果与归因，2026-11-29） |
 | `stage3_pole_stress/` | `robust_push` 压测 CUDA 复核 + tier2/3 不可达证据（2026-11-29） |
+| [`stage4_pole_self_eval/`](stage4_pole_self_eval/README.md) | S 型绕杆正式 40 次自评、提交用 JSON 和 CSV、复跑对比与演示图 |
 
 ## 提交红线
 

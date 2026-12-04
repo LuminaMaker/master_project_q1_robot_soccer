@@ -1,0 +1,6 @@
+checkpoint,status,checkpoint_sha256,episode_count,successful_episodes,success_rate_pct,wilson95_low_pct,wilson95_high_pct,mean_progress,score_out_of_15,successful_completion_time_count,mean_successful_completion_s,mean_endpoint_error_cm,mean_root_xy_rmse_cm,max_root_xy_rmse_cm,falls,pole_collisions,repeat_json_identical,repeat_csv_identical
+anti_drift_seed0,verified,6f00bb4f660db0ec795b7759048da2df4535c0b107dacf47ea60d12ff893ebbe,40,40,100.0,91.23783988027135,100.0,1.0,15.0,40,13.5,2.1976202867268824,3.1877636557045883,4.897140083410254,0,0,True,True
+anti_drift_seed1,checkpoint_unavailable,c3a2c4962e93cc1e190192b514484b584a57ea20476001f75200b09d46690bd6,,,,,,,,,,,,,,,,
+fast_anchor_seed0,verified,5eb990b017df2c14321ee5dcacfb941ec694fc659dc907ca3d9deee815d5a09a,40,40,100.0,91.23783988027135,100.0,1.0,15.0,40,13.5,2.8974295173409814,3.166959129478163,6.312605992247376,0,0,True,True
+robust_push_seed0,checkpoint_unavailable,69b85fa9defc839f706432ccb94852cdcd2dd8d7673a45dab569fdd7507f84d5,,,,,,,,,,,,,,,,
+robust_push_seed1,verified,51593b478d6c8ae66a7ac1b30830647350886b946a751de41f24d59c16626e18,40,34,85.0,70.9276756335103,92.93881228267963,0.9666666666666668,13.333333333333334,34,13.5,33.06421644684665,3.476801217578361,11.356560196298062,6,0,True,True
